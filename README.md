@@ -2,7 +2,7 @@
 
 A small app that lives in the notch at the top of your Mac. Rest the pointer on it and it opens.
 
-**[Download Islet: coming soon](https://github.com/jtbaum/islet)**
+**[Download Islet 1.0](https://github.com/jtbaum/islet/raw/v1.0/Islet.dmg)**
 
 Works on macOS 14 or later, on Apple silicon and Intel, with or without a notch. It has mostly been tested on one MacBook Air, so tell Jackson if something looks off on yours.
 
@@ -30,6 +30,7 @@ Only do this for apps from people you know.
 Islet looks here a few times a day and updates itself. It only accepts updates signed with Jackson's key. You can turn this off in Settings, under About.
 
 <!-- news -->
+- **1.0** The first version. Hello.
 
 ## Privacy
 

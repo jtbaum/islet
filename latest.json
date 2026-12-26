@@ -1,0 +1,17 @@
+{
+  "tag_name": "v1.0",
+  "draft": false,
+  "prerelease": false,
+  "body": "The first version. Hello.",
+  "html_url": "https://github.com/jtbaum/islet",
+  "assets": [
+    {
+      "name": "Islet.dmg",
+      "browser_download_url": "https://raw.githubusercontent.com/jtbaum/islet/v1.0/Islet.dmg"
+    },
+    {
+      "name": "Islet.dmg.sig",
+      "browser_download_url": "https://raw.githubusercontent.com/jtbaum/islet/v1.0/Islet.dmg.sig"
+    }
+  ]
+}
